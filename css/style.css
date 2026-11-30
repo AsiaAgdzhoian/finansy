@@ -3,9 +3,9 @@
   --bg: #060a1c;
   --text: #eef2ff;
   --muted: #a9b6dd;
-  --gold: #f5cf78;
+  --gold: #f0a6c8;
   --blue: #8ec5ff;
-  --pink: #f0a6c8;
+  --pink: #f5cf78;
   --accent: var(--gold);
   --accent2: var(--blue);
   --card: rgba(16, 26, 60, 0.72);
@@ -25,9 +25,9 @@ body {
     radial-gradient(1.5px 1.5px at 38% 64%, #fff6dc 50%, transparent 51%),
     radial-gradient(1px 1px at 88% 52%, #ffd9ea 50%, transparent 51%),
     radial-gradient(1px 1px at 24% 88%, #cfe6ff 50%, transparent 51%),
-    radial-gradient(ellipse 70% 45% at 85% 20%, rgba(240, 166, 200, 0.22), transparent 70%),
+    radial-gradient(ellipse 70% 45% at 85% 20%, rgba(245, 207, 120, 0.22), transparent 70%),
     radial-gradient(ellipse 80% 50% at 15% 60%, rgba(70, 120, 220, 0.26), transparent 70%),
-    radial-gradient(ellipse 60% 40% at 60% 100%, rgba(245, 207, 120, 0.14), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 60% 100%, rgba(240, 166, 200, 0.14), transparent 70%),
     linear-gradient(180deg, #0a1538 0%, var(--bg) 55%, #0b0f2a 100%);
   background-attachment: fixed;
 }
@@ -54,11 +54,11 @@ p.lead { color: var(--muted); margin-top: 0; }
   text-decoration: none;
   transition: border-color .2s, box-shadow .2s;
 }
-.card:hover { border-color: var(--pink); box-shadow: 0 0 22px rgba(240, 166, 200, 0.22); }
+.card:hover { border-color: var(--gold); box-shadow: 0 0 22px rgba(240, 166, 200, 0.22); }
 .card h3 { margin: 0 0 4px; font-size: 1.05rem; color: #ffffff; }
 .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 .tag { display: inline-block; font-size: 0.75rem; padding: 2px 8px; border-radius: 999px; background: var(--tag); color: var(--blue); margin-right: 6px; }
-.tag.todo { background: rgba(240, 166, 200, 0.16); color: var(--pink); }
+.tag.todo { background: rgba(245, 207, 120, 0.16); color: var(--pink); }
 .box { background: rgba(16, 26, 60, 0.72); border: 1px solid var(--border); border-left: 4px solid var(--pink); border-radius: 10px; padding: 12px 16px; margin: 14px 0; }
 a { color: var(--blue); }
 ul, ol { padding-left: 22px; }
