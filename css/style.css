@@ -1,13 +1,16 @@
-/* Тема «Звёздная станция»: собственное оформление, без чужих персонажей и изображений */
+/* Тема «Ночное небо»: палитра вдохновлена ночными снимками неба (тёмно-синий, голубой, розовый, золотой). Собственная вёрстка, без фотографий. */
 :root {
-  --bg: #070b1a;
-  --text: #e6ecff;
-  --muted: #9aa6d1;
-  --accent: #ffb547;
-  --accent2: #6ee7ff;
-  --card: #111a33;
-  --border: #243152;
-  --tag: #1c2a4d;
+  --bg: #060a1c;
+  --text: #eef2ff;
+  --muted: #a9b6dd;
+  --gold: #f5cf78;
+  --blue: #8ec5ff;
+  --pink: #f0a6c8;
+  --accent: var(--gold);
+  --accent2: var(--blue);
+  --card: rgba(16, 26, 60, 0.72);
+  --border: rgba(142, 197, 255, 0.18);
+  --tag: rgba(142, 197, 255, 0.14);
 }
 * { box-sizing: border-box; }
 body {
@@ -18,39 +21,46 @@ body {
   min-height: 100vh;
   background:
     radial-gradient(1px 1px at 12% 18%, #ffffff 50%, transparent 51%),
-    radial-gradient(1px 1px at 70% 9%, #cfe3ff 50%, transparent 51%),
-    radial-gradient(1.5px 1.5px at 38% 64%, #ffffff 50%, transparent 51%),
-    radial-gradient(1px 1px at 88% 52%, #ffe9b8 50%, transparent 51%),
-    radial-gradient(1px 1px at 24% 88%, #cfe3ff 50%, transparent 51%),
-    radial-gradient(ellipse at top, #16244a 0%, var(--bg) 60%);
+    radial-gradient(1px 1px at 70% 9%, #cfe6ff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 38% 64%, #fff6dc 50%, transparent 51%),
+    radial-gradient(1px 1px at 88% 52%, #ffd9ea 50%, transparent 51%),
+    radial-gradient(1px 1px at 24% 88%, #cfe6ff 50%, transparent 51%),
+    radial-gradient(ellipse 70% 45% at 85% 20%, rgba(240, 166, 200, 0.22), transparent 70%),
+    radial-gradient(ellipse 80% 50% at 15% 60%, rgba(70, 120, 220, 0.26), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 60% 100%, rgba(245, 207, 120, 0.14), transparent 70%),
+    linear-gradient(180deg, #0a1538 0%, var(--bg) 55%, #0b0f2a 100%);
   background-attachment: fixed;
 }
 main { max-width: 760px; margin: 0 auto; padding: 24px 18px 64px; }
-header.site { border-bottom: 1px solid var(--border); background: rgba(7, 11, 26, 0.85); backdrop-filter: blur(6px); position: sticky; top: 0; }
+header.site { border-bottom: 1px solid var(--border); background: rgba(6, 10, 28, 0.8); backdrop-filter: blur(8px); position: sticky; top: 0; }
 header.site .inner { max-width: 760px; margin: 0 auto; padding: 14px 18px; display: flex; gap: 16px; align-items: center; justify-content: space-between; }
-header.site a { color: var(--accent2); text-decoration: none; font-weight: 600; }
-h1 { font-size: 1.8rem; margin: 8px 0 4px; color: #ffffff; }
-h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--accent); }
-h2::before { content: "✦ "; color: var(--accent2); }
+header.site a { color: var(--gold); text-decoration: none; font-weight: 600; }
+h1 {
+  font-size: 1.8rem; margin: 8px 0 4px; color: #ffffff;
+  background: linear-gradient(90deg, #ffffff 0%, var(--gold) 45%, var(--pink) 75%, var(--blue) 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--gold); }
+h2::before { content: "✦ "; color: var(--pink); }
 p.lead { color: var(--muted); margin-top: 0; }
 .card {
   display: block;
-  background: var(--card);
+  background: linear-gradient(135deg, rgba(30, 44, 96, 0.8), rgba(16, 26, 60, 0.72));
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 14px;
   padding: 16px 18px;
   margin: 12px 0;
   color: inherit;
   text-decoration: none;
   transition: border-color .2s, box-shadow .2s;
 }
-.card:hover { border-color: var(--accent2); box-shadow: 0 0 18px rgba(110, 231, 255, 0.18); }
+.card:hover { border-color: var(--pink); box-shadow: 0 0 22px rgba(240, 166, 200, 0.22); }
 .card h3 { margin: 0 0 4px; font-size: 1.05rem; color: #ffffff; }
 .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
-.tag { display: inline-block; font-size: 0.75rem; padding: 2px 8px; border-radius: 999px; background: var(--tag); color: var(--accent2); margin-right: 6px; }
-.tag.todo { background: #3a2a14; color: var(--accent); }
-.box { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 16px; margin: 14px 0; }
-a { color: var(--accent2); }
+.tag { display: inline-block; font-size: 0.75rem; padding: 2px 8px; border-radius: 999px; background: var(--tag); color: var(--blue); margin-right: 6px; }
+.tag.todo { background: rgba(240, 166, 200, 0.16); color: var(--pink); }
+.box { background: rgba(16, 26, 60, 0.72); border: 1px solid var(--border); border-left: 4px solid var(--pink); border-radius: 10px; padding: 12px 16px; margin: 14px 0; }
+a { color: var(--blue); }
 ul, ol { padding-left: 22px; }
 li { margin: 6px 0; }
 strong { color: #ffffff; }

@@ -6,19 +6,19 @@
   <title>Карта тем и связей</title>
   <link rel="stylesheet" href="css/style.css">
   <style>
-    .map-wrap { background: #0c1328; border: 1px solid var(--border); border-radius: 14px; padding: 12px; overflow-x: auto; }
+    .map-wrap { background: rgba(12, 19, 44, 0.8); border: 1px solid var(--border); border-radius: 14px; padding: 12px; overflow-x: auto; }
     .map-wrap svg { width: 100%; min-width: 560px; height: auto; display: block; }
     .n rect { fill: #1c2a4d; stroke: var(--accent); stroke-width: 1.5; }
     .n text { fill: #ffffff; font: 600 14px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-anchor: middle; }
     .n.opt rect { fill: #111a33; stroke: var(--muted); stroke-dasharray: 6 5; }
     .n.opt text { fill: var(--muted); }
-    .n:hover rect { stroke: var(--accent2); }
-    .e { stroke: #6f7fb0; stroke-width: 1.8; fill: none; marker-end: url(#ah); }
+    .n:hover rect { stroke: var(--pink); }
+    .e { stroke: #8ec5ff; stroke-width: 1.8; fill: none; marker-end: url(#ah); }
     .e.dash { stroke-dasharray: 6 5; }
     .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.85rem; color: var(--muted); margin: 14px 0; }
     .legend span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; background: #1c2a4d; border: 1.5px solid var(--accent); }
     .legend span.opt::before { background: #111a33; border: 1.5px dashed var(--muted); }
-    .legend span.arr::before { content: "→"; background: none; border: none; width: auto; height: auto; color: #6f7fb0; font-weight: 700; }
+    .legend span.arr::before { content: "→"; background: none; border: none; width: auto; height: auto; color: #8ec5ff; font-weight: 700; }
   </style>
 </head>
 <body>
@@ -37,7 +37,7 @@
     <svg viewBox="0 0 800 680" role="img" aria-label="Карта тем курса">
       <defs>
         <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-          <path d="M0,0 L10,5 L0,10 z" fill="#6f7fb0"/>
+          <path d="M0,0 L10,5 L0,10 z" fill="#8ec5ff"/>
         </marker>
       </defs>
 
