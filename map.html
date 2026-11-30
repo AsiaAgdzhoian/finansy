@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Карта тем и связей</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .map-wrap { background: #0c1328; border: 1px solid var(--border); border-radius: 14px; padding: 12px; overflow-x: auto; }
+    .map-wrap svg { width: 100%; min-width: 560px; height: auto; display: block; }
+    .n rect { fill: #1c2a4d; stroke: var(--accent); stroke-width: 1.5; }
+    .n text { fill: #ffffff; font: 600 14px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; text-anchor: middle; }
+    .n.opt rect { fill: #111a33; stroke: var(--muted); stroke-dasharray: 6 5; }
+    .n.opt text { fill: var(--muted); }
+    .n:hover rect { stroke: var(--accent2); }
+    .e { stroke: #6f7fb0; stroke-width: 1.8; fill: none; marker-end: url(#ah); }
+    .e.dash { stroke-dasharray: 6 5; }
+    .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.85rem; color: var(--muted); margin: 14px 0; }
+    .legend span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; background: #1c2a4d; border: 1.5px solid var(--accent); }
+    .legend span.opt::before { background: #111a33; border: 1.5px dashed var(--muted); }
+    .legend span.arr::before { content: "→"; background: none; border: none; width: auto; height: auto; color: #6f7fb0; font-weight: 700; }
+  </style>
+</head>
+<body>
+<header class="site"><div class="inner"><a href="index.html">← Финансы</a><span class="note">карта</span></div></header>
+<main>
+  <h1>Карта тем и связей</h1>
+  <p class="lead">Темы идут сверху вниз: от основ к решениям. Стрелка показывает, что стоит прочитать раньше. Нажмите на узел, чтобы открыть страницу.</p>
+
+  <div class="legend">
+    <span>есть страница</span>
+    <span class="opt">опционально или дополнительно</span>
+    <span class="arr">что нужно знать раньше</span>
+  </div>
+
+  <div class="map-wrap">
+    <svg viewBox="0 0 800 680" role="img" aria-label="Карта тем курса">
+      <defs>
+        <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M0,0 L10,5 L0,10 z" fill="#6f7fb0"/>
+        </marker>
+      </defs>
+
+      <!-- связи -->
+      <path class="e" d="M130 122 L130 198"/>
+      <path class="e" d="M130 262 L130 338"/>
+      <path class="e" d="M130 402 L130 478"/>
+      <path class="e" d="M400 122 L400 198"/>
+      <path class="e" d="M505 96 C545 96 545 230 565 230"/>
+      <path class="e" d="M670 122 L670 198"/>
+      <path class="e" d="M400 262 L400 338"/>
+      <path class="e" d="M400 402 L400 478"/>
+      <path class="e dash" d="M670 262 L670 338"/>
+
+      <!-- узлы -->
+      <a href="topics/ai-basics.html"><g class="n"><rect x="25" y="58" width="210" height="64" rx="12"/><text x="130" y="84">ИИ и мои финансы</text><text x="130" y="104">основы</text></g></a>
+      <a href="topics/investing-basics.html"><g class="n"><rect x="295" y="58" width="210" height="64" rx="12"/><text x="400" y="84">Инвестиции</text><text x="400" y="104">с нуля</text></g></a>
+      <a href="topics/personal-fortress.html"><g class="n"><rect x="565" y="58" width="210" height="64" rx="12"/><text x="670" y="84">Личная крепость</text><text x="670" y="104">аудит и защита</text></g></a>
+
+      <a href="topics/ai-tools.html"><g class="n"><rect x="25" y="198" width="210" height="64" rx="12"/><text x="130" y="224">ИИ-инструменты</text><text x="130" y="244">для работы и жизни</text></g></a>
+      <a href="topics/pension.html"><g class="n"><rect x="295" y="198" width="210" height="64" rx="12"/><text x="400" y="224">Пенсия и</text><text x="400" y="244">накопления</text></g></a>
+      <a href="topics/portfolio.html"><g class="n"><rect x="565" y="198" width="210" height="64" rx="12"/><text x="670" y="224">Как собрать</text><text x="670" y="244">свой портфель</text></g></a>
+
+      <a href="topics/claude-cowork.html"><g class="n"><rect x="25" y="338" width="210" height="64" rx="12"/><text x="130" y="364">Claude Cowork</text><text x="130" y="384">как партнёр</text></g></a>
+      <a href="topics/relocation.html"><g class="n"><rect x="295" y="338" width="210" height="64" rx="12"/><text x="400" y="364">Переезд:</text><text x="400" y="384">документы, сроки, банки</text></g></a>
+      <a href="topics/kids-portfolio.html"><g class="n opt"><rect x="565" y="338" width="210" height="64" rx="12"/><text x="670" y="364">Детский портфель</text><text x="670" y="384">опционально</text></g></a>
+
+      <a href="topics/ai-agents.html"><g class="n"><rect x="25" y="478" width="210" height="64" rx="12"/><text x="130" y="504">Команда</text><text x="130" y="524">ИИ-агентов</text></g></a>
+      <a href="topics/real-estate.html"><g class="n"><rect x="295" y="478" width="210" height="64" rx="12"/><text x="400" y="504">Недвижимость</text><text x="400" y="524">в текущих условиях</text></g></a>
+
+      <a href="topics/reading.html"><g class="n opt"><rect x="295" y="598" width="210" height="64" rx="12"/><text x="400" y="624">Дополнительно:</text><text x="400" y="644">книги и фильмы</text></g></a>
+    </svg>
+  </div>
+
+  <footer>Карта показывает порядок тем, а не обязательную последовательность. Пунктирные узлы можно пропустить.</footer>
+</main>
+</body>
+</html>
