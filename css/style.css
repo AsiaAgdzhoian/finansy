@@ -66,3 +66,17 @@ li { margin: 6px 0; }
 strong { color: #ffffff; }
 .note { color: var(--muted); font-size: 0.9rem; }
 footer { margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
+
+/* Структура уроков */
+.toc { counter-reset: t; list-style: none; padding-left: 0; }
+.toc li { counter-increment: t; padding: 4px 0; }
+.toc li::before { content: counter(t) ". "; color: var(--blue); font-weight: 700; }
+.lesson-num { font-size: 0.78rem; color: var(--blue); letter-spacing: .08em; text-transform: uppercase; margin: 28px 0 0; }
+.task { border: 1px dashed var(--gold); border-radius: 10px; padding: 12px 16px; margin: 16px 0; background: rgba(245, 207, 120, 0.06); }
+.check { border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin: 16px 0; background: rgba(142, 197, 255, 0.07); }
+.check ul { padding-left: 0; list-style: none; }
+.check li::before { content: "☐  "; color: var(--blue); }
+.example { border-left: 3px solid var(--blue); padding: 8px 14px; margin: 14px 0; background: rgba(142, 197, 255, 0.05); color: var(--muted); }
+table { border-collapse: collapse; width: 100%; margin: 14px 0; font-size: 0.92rem; }
+th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { color: var(--gold); font-weight: 600; background: rgba(16, 26, 60, 0.6); }
