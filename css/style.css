@@ -54,7 +54,7 @@ p.lead { color: var(--muted); margin-top: 0; }
   text-decoration: none;
   transition: border-color .2s, box-shadow .2s;
 }
-.card:hover { border-color: var(--gold); box-shadow: 0 0 22px rgba(240, 166, 200, 0.22); }
+.card:hover { border-color: var(--gold); box-shadow: 0 0 22px rgba(245, 207, 120, 0.22); }
 .card h3 { margin: 0 0 4px; font-size: 1.05rem; color: #ffffff; }
 .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 .tag { display: inline-block; font-size: 0.75rem; padding: 2px 8px; border-radius: 999px; background: var(--tag); color: var(--blue); margin-right: 6px; }
